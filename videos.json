@@ -1,6 +1,13 @@
 {
   "videos": [
     {
+      "id": "pF8fzHC9810",
+      "title": "SRTELUGU TECHTUTS is live",
+      "url": "https://www.youtube.com/watch?v=pF8fzHC9810",
+      "thumbnail": "https://i.ytimg.com/vi/pF8fzHC9810/hqdefault.jpg",
+      "published": "2026-12-06T15:47:32+00:00"
+    },
+    {
       "id": "AqgTrpVxfdQ",
       "title": "రాజు స్నేహితుడు అవుతాడంటా #shorts",
       "url": "https://www.youtube.com/watch?v=AqgTrpVxfdQ",
@@ -76,13 +83,6 @@
       "url": "https://www.youtube.com/watch?v=TfaX47aHUto",
       "thumbnail": "https://i.ytimg.com/vi/TfaX47aHUto/hqdefault.jpg",
       "published": "2026-11-05T17:38:30+00:00"
-    },
-    {
-      "id": "ouLYZAUt0Ec",
-      "title": "యేసు దేవుడు అనడానికి ఆధారాలు #3 #shorts",
-      "url": "https://www.youtube.com/watch?v=ouLYZAUt0Ec",
-      "thumbnail": "https://i.ytimg.com/vi/ouLYZAUt0Ec/hqdefault.jpg",
-      "published": "2026-11-05T17:24:31+00:00"
     }
   ]
 }
