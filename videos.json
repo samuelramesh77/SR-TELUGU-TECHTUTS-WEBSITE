@@ -1,11 +1,25 @@
 {
   "videos": [
     {
+      "id": "zfdldT83BZE",
+      "title": "SRTELUGU TECHTUTS is live",
+      "url": "https://www.youtube.com/watch?v=zfdldT83BZE",
+      "thumbnail": "https://i.ytimg.com/vi/zfdldT83BZE/hqdefault.jpg",
+      "published": "2026-12-07T14:49:48+00:00"
+    },
+    {
+      "id": "vJ6OgKxGeZE",
+      "title": "SRTELUGU TECHTUTS is live",
+      "url": "https://www.youtube.com/watch?v=vJ6OgKxGeZE",
+      "thumbnail": "https://i.ytimg.com/vi/vJ6OgKxGeZE/hqdefault.jpg",
+      "published": "2026-12-07T14:32:02+00:00"
+    },
+    {
       "id": "pF8fzHC9810",
       "title": "SRTELUGU TECHTUTS is live",
       "url": "https://www.youtube.com/watch?v=pF8fzHC9810",
       "thumbnail": "https://i.ytimg.com/vi/pF8fzHC9810/hqdefault.jpg",
-      "published": "2026-12-06T15:47:32+00:00"
+      "published": "2026-12-07T05:48:41+00:00"
     },
     {
       "id": "AqgTrpVxfdQ",
@@ -69,20 +83,6 @@
       "url": "https://www.youtube.com/watch?v=T5r9IbPI-Fk",
       "thumbnail": "https://i.ytimg.com/vi/T5r9IbPI-Fk/hqdefault.jpg",
       "published": "2026-11-08T02:02:44+00:00"
-    },
-    {
-      "id": "UVS50TZLj18",
-      "title": "దేవుడు చూస్తాడు జాగ్రత్త? నీ హృదయం సరిగ్గా ఉంటేనే ఇవ్వు? లేకపోతే ఇవ్వకు",
-      "url": "https://www.youtube.com/watch?v=UVS50TZLj18",
-      "thumbnail": "https://i.ytimg.com/vi/UVS50TZLj18/hqdefault.jpg",
-      "published": "2026-11-07T14:13:33+00:00"
-    },
-    {
-      "id": "TfaX47aHUto",
-      "title": "వాడిపోకముందే నన్ను వాడుకో || christian song ||",
-      "url": "https://www.youtube.com/watch?v=TfaX47aHUto",
-      "thumbnail": "https://i.ytimg.com/vi/TfaX47aHUto/hqdefault.jpg",
-      "published": "2026-11-05T17:38:30+00:00"
     }
   ]
 }
