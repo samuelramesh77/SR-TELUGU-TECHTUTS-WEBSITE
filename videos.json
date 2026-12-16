@@ -1,6 +1,13 @@
 {
   "videos": [
     {
+      "id": "BpZb2Tg_fdo",
+      "title": "SRTELUGU TECHTUTS is live",
+      "url": "https://www.youtube.com/watch?v=BpZb2Tg_fdo",
+      "thumbnail": "https://i.ytimg.com/vi/BpZb2Tg_fdo/hqdefault.jpg",
+      "published": "2026-12-16T19:02:05+00:00"
+    },
+    {
       "id": "uL2nQkWERcs",
       "title": "SRTELUGU TECHTUTS is live",
       "url": "https://www.youtube.com/watch?v=uL2nQkWERcs",
@@ -76,13 +83,6 @@
       "url": "https://www.youtube.com/watch?v=Jsky3JYYLsM",
       "thumbnail": "https://i.ytimg.com/vi/Jsky3JYYLsM/hqdefault.jpg",
       "published": "2026-12-12T15:31:27+00:00"
-    },
-    {
-      "id": "KhSubZVC7LY",
-      "title": "LIVE WITH SR",
-      "url": "https://www.youtube.com/watch?v=KhSubZVC7LY",
-      "thumbnail": "https://i.ytimg.com/vi/KhSubZVC7LY/hqdefault.jpg",
-      "published": "2026-12-12T07:40:28+00:00"
     }
   ]
 }
